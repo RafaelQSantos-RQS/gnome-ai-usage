@@ -1,0 +1,7 @@
+{
+  "uuid": "ai-usage-monitor@rafaelqsantos.github.com",
+  "name": "AI Usage Monitor",
+  "description": "Shows AI plan usage limits from ai-usagebar in the top bar.",
+  "shell-version": ["50"],
+  "version": 1
+}

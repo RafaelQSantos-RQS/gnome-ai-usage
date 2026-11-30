@@ -1,0 +1,97 @@
+.aiu-header {
+    padding-bottom: 4px;
+}
+
+.aiu-title {
+    font-weight: bold;
+}
+
+.aiu-meta {
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+.aiu-vendor-box {
+    min-width: 280px;
+    padding: 2px 0;
+}
+
+.aiu-vendor {
+    font-weight: bold;
+}
+
+.aiu-section {
+    font-size: 0.9em;
+    font-weight: bold;
+    opacity: 0.85;
+    margin-top: 8px;
+}
+
+.aiu-row {
+    margin-top: 4px;
+}
+
+.aiu-row-value {
+    font-feature-settings: "tnum";
+}
+
+.aiu-detail {
+    font-size: 0.8em;
+    opacity: 0.6;
+}
+
+.aiu-track {
+    width: 120px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: rgba(127, 127, 127, 0.35);
+    margin-top: 3px;
+}
+
+.aiu-fill {
+    height: 4px;
+    border-radius: 2px;
+}
+
+.aiu-fill-low {
+    background-color: #3584e4;
+}
+
+.aiu-fill-mid {
+    background-color: #62a0ea;
+}
+
+.aiu-fill-high {
+    background-color: #e5a50a;
+}
+
+.aiu-fill-critical {
+    background-color: #e01b24;
+}
+
+#panel .panel-button .system-status-icon.aiu-icon-high {
+    color: #e5a50a;
+}
+
+#panel .panel-button .system-status-icon.aiu-icon-critical {
+    color: #e01b24;
+}
+
+.aiu-icon-stale {
+    opacity: 0.5;
+}
+
+.aiu-stale {
+    color: #e5a50a;
+    font-size: 0.8em;
+}
+
+.aiu-error {
+    color: #e01b24;
+    font-size: 0.85em;
+}
+
+.aiu-empty {
+    font-style: italic;
+    opacity: 0.7;
+}
